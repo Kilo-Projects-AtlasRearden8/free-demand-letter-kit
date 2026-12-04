@@ -1,0 +1,6 @@
+Problem: Consumers need to write formal demand letters for refunds, warranty claims, and noisy neighbors but lack accessible templates; a realistic example is a tenant whose landlord refuses to return a $1,200 security deposit despite move-out photos and a signed walkthrough checklist.
+Who: Renters, buyers of defective products, and homeowners dealing with neighbor disputes who cannot afford a lawyer for routine letters.
+Today: They copy random web templates with inconsistent formatting, missing legal elements, or outdated statutes; some pay $200–$500 for a lawyer to draft a one-page letter.
+Alternatives: (1) LawDepot/Rocket Lawyer — require accounts, upsell subscriptions, and lock downloads behind paywalls; (2) Free government PDF guides — static, not fillable, no delivery tracking log.
+Why this wins: Provides three ready-to-use, fillable Markdown/HTML templates plus a delivery log, works offline, no account, no data collection, prints cleanly, and includes plain-English guidance — all under a permissive license.
+VERDICT: BUILD
